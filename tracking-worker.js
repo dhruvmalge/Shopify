@@ -10,9 +10,9 @@
  *
  * ENV / SECRETS (Worker -> Settings -> Variables and Secrets)
  *   SHOPIFY_SHOP        = your-store.myshopify.com
- *   SHOPIFY_TOKEN       = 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 (custom app Admin API token, free)
+ *   SHOPIFY_TOKEN       = shpss (custom app Admin API token, free)
  *   API_VERSION         = 2026-10  (optional)
- *   ALLOWED_ORIGINS     = https://pegasusprintsbharat.myshopify.com,https://pegasusprintsbharat.com
+ *   ALLOWED_ORIGINS     = https://myshop.myshopify.com,https://mysite.com
  *   TRACK_INDEX         = KV namespace binding (optional, speeds up AWB lookup)
  *   TRACK17_TOKEN       = 17TRACK API key (optional, only if you already have one)
  *
